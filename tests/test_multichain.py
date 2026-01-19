@@ -46,13 +46,14 @@ def test_multichain_workflow():
     
     # Read sample data from DuckDB and create input list
     data = read_from_duckdb(
-            table_name="sample_data", 
+            #table_name="sample_data",
+            table_name="crm_text_workshops_collection",
             duckdb_path="input.duckdb"
             )
 
     input_text = sentiment_analyzer.SentimentAnalyzer()._create_input_list(data, text_column='Notes')
 
-    result = parallel_chain.batch(input_text)
+    result = parallel_chain.batch(input_text, return_exceptions=True)
 
     output_data = data.with_columns(
         pl.Series("Translation", [res["translation"] for res in result]),

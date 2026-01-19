@@ -25,12 +25,11 @@ Use "Translate text" workflow
 ### Text summary
 
 1. Ask user for necessary inputs:
-   - input_file_path
-   - nrows
+   - input_table_name
    - batch_size
    - text_column
    - length
-   - output_path
+   - output_table
 
    If user needs help for some of the input parameters, run following command to get help:
    ```
@@ -86,3 +85,5 @@ Use "Translate text" workflow
 **Script cannot be found**: If the Agent gets this error, use `powershell`commands to search for the script on the local machine.
 
 **Parameters missing or incorrect**: If the Agent gets error regarding any missing or incorrect input parameters, repeat *step 1* and confirm with user.
+
+**IOException**: In case of IOException because DuckDB is open in another process, get the PID and stop it in `powershell`.
