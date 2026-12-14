@@ -1,0 +1,82 @@
+[
+  {
+    "liga_id": "52661",
+    "klasse": "Landesliga",
+    "altersklasse": "Senioren",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Landesliga Männer"
+  },
+  {
+    "liga_id": "53700",
+    "klasse": "Landesliga",
+    "altersklasse": "U18",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 U18M  - Landesliga"
+  },
+  {
+    "liga_id": "53701",
+    "klasse": "Landesliga",
+    "altersklasse": "U16",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 U16M - Landesliga"
+  },
+  {
+    "liga_id": "56470",
+    "klasse": "Landesliga",
+    "altersklasse": "U16",
+    "geschlecht": "weiblich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Landesliga U16w"
+  },
+  {
+    "liga_id": "53702",
+    "klasse": "Landesliga",
+    "altersklasse": "U14",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 U14M - Landesliga"
+  },
+  {
+    "liga_id": "52664",
+    "klasse": "Bezirksliga",
+    "altersklasse": "Senioren",
+    "geschlecht": "weiblich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Bezirksliga Frauen"
+  },
+  {
+    "liga_id": "53705",
+    "klasse": "Bezirksliga",
+    "altersklasse": "U14",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 U14M - Bezirksliga"
+  },
+  {
+    "liga_id": "56317",
+    "klasse": "Kreisliga",
+    "altersklasse": "U12",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Kreisliga U12 mix"
+  },
+  {
+    "liga_id": "52665",
+    "klasse": "Kreisliga A",
+    "altersklasse": "Senioren",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Kreisliga A Männer"
+  },
+  {
+    "liga_id": "52666",
+    "klasse": "Kreisliga B",
+    "altersklasse": "Senioren",
+    "geschlecht": "männlich",
+    "bezirk": "Rhein/Neckar",
+    "liganame": "BBW1 Kreisliga B1 Männer"
+  }
+]
